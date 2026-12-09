@@ -1,0 +1,254 @@
+[
+  {
+    "path": "App.tsx",
+    "file": {
+      "file_name": "/mnt/data/src/App.tsx",
+      "storage_handle": "",
+      "storage_type": "BASE64"
+    }
+  },
+  {
+    "path": "assets/42bbc1cc22bdce0f-image_20261203_173708.webp",
+    "file": {
+      "file_name": "resource/image_20261203_173708.webp",
+      "storage_handle": "",
+      "storage_type": "EVERSTORE",
+      "fbid": 1545022045350770,
+      "mime": "image/webp",
+      "href": "https://scontent.xx.fbcdn.net/v/t39.105495-1/933878882_1829272804890215_7251592262939313533_n.webp?_nc_ht=scontent.xx.fbcdn.net&_nc_cat=111&_nc_ohc=uxV4bBgZYuoQ7kNvwEhehPt&sdl=0&ccb=14-4&oh=00_AQVdsAgaaCUmKL2w-Km6XUqRLBdGtQRHHsPQIWKqd6XQhA&oe=6B1799DC&_nc_sid=a21977",
+      "width": 1920,
+      "height": 1280,
+      "source_identifiers": [
+        {
+          "type": "fbid",
+          "value": 17841403394494471
+        },
+        {
+          "type": "fbid",
+          "value": 17841454836795279
+        },
+        {
+          "type": "typed_fbid",
+          "value": {
+            "fbid": 1545021998684108,
+            "fbtype": 67656
+          }
+        },
+        {
+          "type": "typed_fbid",
+          "value": {
+            "fbid": 1545022045350770,
+            "fbtype": 67656
+          }
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-p-51aeed11d594f89e13f435b325e4ccf2f11b0cce836f9c03/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.instagram.com/reel/DPUSeugjph2/"
+        },
+        {
+          "type": "url",
+          "value": "https://www.instagram.com/reel/DR4246tjk5o/"
+        },
+        {
+          "type": "url",
+          "value": "https://www.instagram.com/reel/DTBbtAsk-ff/"
+        },
+        {
+          "type": "url",
+          "value": "https://www.instagram.com/reel/DU_wKD7DlgD/"
+        },
+        {
+          "type": "url",
+          "value": "https://www.instagram.com/reel/DVrQg-BE6HI/"
+        },
+        {
+          "type": "url",
+          "value": "https://www.instagram.com/reel/DYDV675TqW2/"
+        },
+        {
+          "type": "url",
+          "value": "https://www.instagram.com/reel/Dbl42UhT-jK/"
+        },
+        {
+          "type": "url",
+          "value": "https://www.instagram.com/reel/Dcwwjk3zbTS/"
+        },
+        {
+          "type": "url",
+          "value": "meta1p://social-post"
+        },
+        {
+          "type": "media_id",
+          "value": "17893483665334480"
+        },
+        {
+          "type": "media_id",
+          "value": "17915398089249210"
+        },
+        {
+          "type": "media_id",
+          "value": "17946080919257835"
+        },
+        {
+          "type": "media_id",
+          "value": "17958778731057741"
+        },
+        {
+          "type": "media_id",
+          "value": "18083444036506554"
+        },
+        {
+          "type": "media_id",
+          "value": "18146061091549325"
+        },
+        {
+          "type": "media_id",
+          "value": "18167684245410413"
+        },
+        {
+          "type": "media_id",
+          "value": "18294921811273334"
+        }
+      ],
+      "source_tools": [
+        "container.build_react_artifact",
+        "container.create",
+        "container.create_web_artifact_agent_stateful",
+        "container.edit_file",
+        "container.image_gen",
+        "container.validate_react_artifact",
+        "media.generate_image"
+      ]
+    }
+  },
+  {
+    "path": "assets/6622319b9b014c33-image_20261203_173707.webp",
+    "file": {
+      "file_name": "resource/image_20261203_173707.webp",
+      "storage_handle": "",
+      "storage_type": "EVERSTORE",
+      "fbid": 1545021998684108,
+      "mime": "image/webp",
+      "href": "https://scontent.xx.fbcdn.net/v/t39.105495-1/932420462_1148739374552731_411818110549169945_n.webp?_nc_ht=scontent.xx.fbcdn.net&_nc_cat=107&_nc_ohc=wdLobjKl5e8Q7kNvwGsGgfM&sdl=0&ccb=14-4&oh=00_AQVkcwWoeULRGFYzPvGYwp72-MVH-KqIJwB8WaY_a7ze3w&oe=6B1789F5&_nc_sid=a21977",
+      "width": 1920,
+      "height": 1280,
+      "source_identifiers": [
+        {
+          "type": "fbid",
+          "value": 17841403394494471
+        },
+        {
+          "type": "fbid",
+          "value": 17841454836795279
+        },
+        {
+          "type": "typed_fbid",
+          "value": {
+            "fbid": 1545021998684108,
+            "fbtype": 67656
+          }
+        },
+        {
+          "type": "typed_fbid",
+          "value": {
+            "fbid": 1545022045350770,
+            "fbtype": 67656
+          }
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-p-51aeed11d594f89e13f435b325e4ccf2f11b0cce836f9c03/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.instagram.com/reel/DPUSeugjph2/"
+        },
+        {
+          "type": "url",
+          "value": "https://www.instagram.com/reel/DR4246tjk5o/"
+        },
+        {
+          "type": "url",
+          "value": "https://www.instagram.com/reel/DTBbtAsk-ff/"
+        },
+        {
+          "type": "url",
+          "value": "https://www.instagram.com/reel/DU_wKD7DlgD/"
+        },
+        {
+          "type": "url",
+          "value": "https://www.instagram.com/reel/DVrQg-BE6HI/"
+        },
+        {
+          "type": "url",
+          "value": "https://www.instagram.com/reel/DYDV675TqW2/"
+        },
+        {
+          "type": "url",
+          "value": "https://www.instagram.com/reel/Dbl42UhT-jK/"
+        },
+        {
+          "type": "url",
+          "value": "https://www.instagram.com/reel/Dcwwjk3zbTS/"
+        },
+        {
+          "type": "url",
+          "value": "meta1p://social-post"
+        },
+        {
+          "type": "media_id",
+          "value": "17893483665334480"
+        },
+        {
+          "type": "media_id",
+          "value": "17915398089249210"
+        },
+        {
+          "type": "media_id",
+          "value": "17946080919257835"
+        },
+        {
+          "type": "media_id",
+          "value": "17958778731057741"
+        },
+        {
+          "type": "media_id",
+          "value": "18083444036506554"
+        },
+        {
+          "type": "media_id",
+          "value": "18146061091549325"
+        },
+        {
+          "type": "media_id",
+          "value": "18167684245410413"
+        },
+        {
+          "type": "media_id",
+          "value": "18294921811273334"
+        }
+      ],
+      "source_tools": [
+        "container.build_react_artifact",
+        "container.create",
+        "container.create_web_artifact_agent_stateful",
+        "container.edit_file",
+        "container.image_gen",
+        "container.validate_react_artifact",
+        "media.generate_image"
+      ]
+    }
+  },
+  {
+    "path": "index.css",
+    "file": {
+      "file_name": "/mnt/data/src/index.css",
+      "storage_handle": "",
+      "storage_type": "BASE64"
+    }
+  }
+]
